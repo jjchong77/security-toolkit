@@ -1,6 +1,8 @@
 # Security Installation Toolkit
+Its first screen says all four: what the project is, the challenge it addresses, what it does, and how to run it.
+This is a Python script designed to automate and make easier various duties related to home-security. In particular, as wireless devices are vulnerable to cyber-attack, the second module - the IP network planner - can help plan out and organize IP addresses to avoid duplicates and validate subnets.
 
-A standalone command-line Python prototype with two modules:
+The current modules are:
 
 1. **Installation Report Generator** — collects customer, job, equipment, and network details and generates a PDF.
 2. **IP Network Planner** — calculates IPv4 subnet details, suggests device addresses, checks for duplicate/out-of-subnet assignments, and exports CSV and JSON files.
