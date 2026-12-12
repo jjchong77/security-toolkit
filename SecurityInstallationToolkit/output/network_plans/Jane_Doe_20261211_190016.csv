@@ -1,0 +1,18 @@
+﻿Plan name,Jane Doe
+Network,192.168.1.0/24
+Subnet mask,255.255.255.0
+Network address,192.168.1.0
+Broadcast address,192.168.1.255
+DNS server,
+
+Device type,Device name,IP address,Subnet mask,Default gateway,DNS server
+Router,Router / Gateway,192.168.1.1,255.255.255.0,192.168.1.1,
+NVR,NVR,192.168.1.2,255.255.255.0,192.168.1.1,
+Camera,Camera 1,192.168.1.3,255.255.255.0,192.168.1.1,
+Camera,Camera 2,192.168.1.4,255.255.255.0,192.168.1.1,
+Camera,Camera 3,192.168.1.5,255.255.255.0,192.168.1.1,
+Camera,Camera 4,192.168.1.6,255.255.255.0,192.168.1.1,
+Other,Other 1,192.168.1.7,255.255.255.0,192.168.1.1,
+Other,Other 2,192.168.1.8,255.255.255.0,192.168.1.1,
+Other,Other 3,192.168.1.9,255.255.255.0,192.168.1.1,
+Other,Other 4,192.168.1.10,255.255.255.0,192.168.1.1,
